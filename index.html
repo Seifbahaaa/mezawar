@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>مزوّر! Forged</title>
+<title>Cheating</title>
 <meta name="claude:search" content="Multiplayer party card game in Arabic and English. Players sit around a 3D rooftop table as clay characters, paint over their playing cards with a brush so they look like the target card, and accuse each other of forgery. A bluffing and drawing game for 2 to 6 players, online by room code or against the computer.">
 <meta name="theme-color" content="#27437a">
 <style>
@@ -77,7 +77,7 @@ body.pz #top{display:none}body.jd #hand,body.jd #dock{display:none}body.jd #low{
 </head>
 <body data-s="home">
 <canvas id="gl"></canvas>
-<div id="load"><h1>مزوّر!</h1><p>ثانية واحدة…</p></div>
+<div id="load"><h1>Cheating</h1><p>ثانية واحدة…</p></div>
 <div id="nogl" hidden><p>المتصفح ده مش بيشغّل 3D. جرّب Chrome أو Safari محدّث.<br>This browser can't run 3D.</p></div>
 <header id="ttl"><h1 data-t="title"></h1><p data-t="tag"></p></header>
 <div id="top"><button class="ic" id="bLeave" data-ta="leave"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button class="ic" id="bLang" aria-label="Language">EN</button><span class="sp"></span><button class="ic" id="bSnd" data-ta="sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="wv" d="M16.500 9q2 3 0 6M19 6.500q4 5.500 0 11"/></svg></button></div>
@@ -166,7 +166,7 @@ const save=()=>{try{localStorage.setItem('mezawar',JSON.stringify(LS))}catch(e){
 const cleanName=s=>String(s||'').replace(/[\u0000-\u001f<>]/g,'').trim().slice(0,14);
 
 const TXT={
-ar:{title:'مزوّر!',tag:'ارسم فوق كارتك، وعدّيها على صحابك',name:'اسمك',nameNeed:'اكتب اسمك الأول',
+ar:{title:'Cheating',tag:'ارسم فوق كارتك، وعدّيها على صحابك',name:'اسمك',nameNeed:'اكتب اسمك الأول',
  create:'اعمل أوضة',join:'ادخل',code:'كود الأوضة',solo:'العب ضد الكمبيوتر',how:'إزاي بتتلعب؟',
  tShape:'الجسم',tColor:'اللون',tHat:'الراس',tFace:'الوش',dice:'شكل عشوائي',
  room:'كود الأوضة',copy:'انسخ لينك الدعوة',copied:'اللينك اتنسخ',start:'ابدأ اللعب',waitHost:'مستنيين صاحب الأوضة يبدأ',needTwo:'محتاجين اتنين على الأقل. ضيف كمبيوتر أو ابعت اللينك',
@@ -182,7 +182,7 @@ ar:{title:'مزوّر!',tag:'ارسم فوق كارتك، وعدّيها على 
  emL:'اضحك',emS:'شكّ',emW:'اتصدم',emH:'سلّم',onlineNo:'الأونلاين مش شغال من الصفحة دي. العب ضد الكمبيوتر، أو افتح اللينك العام',
  howL:['كل واحد معاه كروت، واللي يخلّص كروته الأول يكسب.','في دورك هيظهر كارت مطلوب. لو معاك الأصلي نزّله، ولو مش معاك زوّر أي كارت بالفرشة لحد ما يبقى شبهه.','الكارت بينزل مكشوف قدام الكل. أي حد يقدر يدوس «مزوّر!».','لو طلع مزوّر، صاحبه يخسر روح والكارت يرجعله. لو طلع أصلي، اللي اتهمه هو اللي يخسر روح.','الكروت الأصلية نفسها مرسومة بالإيد ومش مظبوطة، فمتتسرعش.','الفرشة الناشفة بتحرّك إيدك من غير ما ترسم. استخدمها لما يكون معاك الأصلي عشان يشكّوا فيك.'],
  bots:['بوت كشري','بوت بطاطس','بوت طعمية','بوت فتّة','بوت بسبوسة','بوت ملوخية'],suit:{H:'قلب',D:'ديناري',S:'بستوني',C:'سباتي'}},
-en:{title:'Forged!',tag:'Paint over your card and sneak it past your friends',name:'Your name',nameNeed:'Type your name first',
+en:{title:'Cheating',tag:'Paint over your card and sneak it past your friends',name:'Your name',nameNeed:'Type your name first',
  create:'Create room',join:'Join',code:'Room code',solo:'Play vs computer',how:'How to play',
  tShape:'Body',tColor:'Color',tHat:'Head',tFace:'Face',dice:'Random look',
  room:'Room code',copy:'Copy invite link',copied:'Link copied',start:'Start game',waitHost:'Waiting for the host to start',needTwo:'You need at least two. Add a computer or send the link',
